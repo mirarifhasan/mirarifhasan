@@ -13,6 +13,22 @@ I work mostly on **payment orchestration**, **distributed systems**, **enterpris
 
 ---
 
+<h3> :briefcase: &nbsp;Experience</h3>
+
+- **Backend Software Engineer** @ [Success Group](https://success-group.ae/) · Apr 2026 – Present<br>
+  Payment orchestration and a real-time gold pricing engine
+
+- **Senior Software Engineer** @ [Hoppscotch](https://hoppscotch.io/) · Dec 2022 – Mar 2026<br>
+  Founding engineer of Hoppscotch Enterprise, grown from 0 to 1K+ paying customers
+
+- **Software Engineer** @ [10 Minute School](https://10minuteschool.com/) · Jun 2021 – Nov 2022<br>
+  Billing and real-time services on a platform serving 10M+ users
+
+- **Software Engineer (Part-time Contract)** @ CodeNode Software Technology · Jul 2020 – Nov 2020<br>
+  POS, inventory and activity-tracking system
+
+---
+
 <h3> :hammer_and_wrench: &nbsp;Tech Stack</h3>
 
 - :dagger: &nbsp;Languages:&nbsp;
@@ -64,6 +80,5 @@ I work mostly on **payment orchestration**, **distributed systems**, **enterpris
   ![](https://img.shields.io/badge/-Uptime_Kuma-0A1A2F?style=flat&logo=uptimekuma)
 
 ---
-
 
 💬 <b>Drop a mail:</b> <a href="mailto:arif.ishan05@gmail.com" target="_blank">arif.ishan05@gmail.com</a>
