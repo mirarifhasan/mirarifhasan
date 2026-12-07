@@ -1,6 +1,6 @@
 ## Mir Arif Hasan [<img align="right" width="400" src="https://github-readme-stats.vercel.app/api?username=mirarifhasan&show_icons=true"/>](https://github.com/mirarifhasan)
 
-> Backend Software Engineer at [Success Group](https://successgroup.ae/) · Previously Senior Software Engineer at [Hoppscotch](https://hoppscotch.io/)
+> Backend Software Engineer at [Success Group](https://success-group.ae/) · Previously Senior Software Engineer at [Hoppscotch](https://hoppscotch.io/)
 
 
 [![](https://img.shields.io/badge/WWW-MirArifHasan-0A1A2F?style=flat)](https://sites.google.com/view/mirarifhasan)
@@ -15,12 +15,12 @@ I work mostly on **payment orchestration**, **distributed systems**, **enterpris
 
 <h3> :rocket: &nbsp;What I've been building</h3>
 
-- **[Success Group](https://successgroup.ae/)** (Dubai, remote): Backend Software Engineer, Apr 2026 to now
+- **[Success Group](https://success-group.ae/)** (Dubai, remote): Backend Software Engineer, Apr 2026 to now
   - Payment orchestration with double-entry ledgering, card tokenization, authorization holds, captures, refunds and settlement reconciliation, made concurrency-safe with idempotency controls and row-level locking
   - A real-time gold pricing engine with multi-provider WebSocket feeds, automatic failover and stale-price safeguards
   - Integrations with UAE PASS, Sumsub KYC, CyberSource/Paymob, FCM, Socket.IO, AWS S3, Twilio and B2B partner APIs
 
-- **[Hoppscotch](https://hoppscotch.io/)** (London, remote): Senior Software Engineer, Product Engineer, Dec 2022 to Mar 2026
+- **[Hoppscotch](https://hoppscotch.io/)** (London, remote): Senior Software Engineer, Dec 2022 to Mar 2026
   - Founding engineer of the enterprise product, taking it from 0 to 1K+ recurring paying customers
   - Multi-tenant enterprise auth on Google Cloud Identity Platform (SAML, OIDC, magic link) for 15+ organizations, plus SCIM user and group provisioning
   - Launched API Mocking and published API docs, which reached 10K+ users in eight months
